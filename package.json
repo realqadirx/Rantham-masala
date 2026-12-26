@@ -1,0 +1,30 @@
+{
+  "name": "rantham-masala",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Online store for RANTHAM spices.",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "check:launch": "node scripts/check-launch.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "nodemailer": "^10.6.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "tailwindcss": "^4.3.5"
+  }
+}
